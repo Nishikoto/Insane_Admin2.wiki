@@ -32,5 +32,5 @@
 
 ## **Crédits ― 👦**
 
-> ### Créer par [Enøs]()
+> ### Créer par [Enøs](https://discord.gg/fivedev)
 > ### Rework par Nishikoto__
