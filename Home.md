@@ -1,0 +1,35 @@
+# Wiki en Français ―――――――――― (Pas de traduction EN)
+
+***
+
+## **Sommaire ― 📚**
+
+> ### 1: [Installation](https://github.com/Nishikoto/Insane_Admin2/wiki/_new#installation--%EF%B8%8F)
+> ### 2: [Preview](https://github.com/Nishikoto/Insane_Admin2/wiki/_new#preview--%EF%B8%8F)
+> ### 3: [Crédits](https://github.com/Nishikoto/Insane_Admin2/wiki/_new#cr%C3%A9dit--)
+***
+## Rejoindre [Flashlife](https://discord.gg/SAKktWDwKz) ― FreeAcces ― 20K start ― Wipe Récent ― Tenues, Voitures, Mappings Inédit
+***
+
+## **Installation ― 🗂️**
+
+> ### 1: Téléchargez le code en fichier .zip
+> ### 2: Déplacer le fichier insane_admin2 dans votre base (fichier _ressources_)
+> ### 3: Insérer la ligne de code ci-dessous dans votre fichier _server.cfg_ ou _resources.cfg_
+> `start insane_admin2`
+> ### 4: Redémarrer votre base pour appliquer les modifications
+
+***
+
+## **Preview ― 🖼️**
+
+> ![Picture 1](https://cdn.discordapp.com/attachments/676626927901212699/891907164841594900/1_pre.PNG)
+> ![Picture 2](https://cdn.discordapp.com/attachments/676626927901212699/891907167064571984/2_pre.PNG)
+> ![Picture 3](https://cdn.discordapp.com/attachments/676626927901212699/891907168838774795/3_pre.PNG)
+
+***
+
+## **Crédits ― 👦**
+
+> ### Créer par [Enøs]()
+> ### Rework par Nishikoto__
