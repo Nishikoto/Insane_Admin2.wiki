@@ -1,7 +1,8 @@
 # Wiki en Français ―――――――――― (Pas de traduction EN)
 
 ***
-
+## Si le téléchargement ne fonctionne pas cliquez [ici](https://mega.nz/file/INsxBSgS#rhXXaWKTPzOlVJrxlK9Pd4TEPdWMbu8qA9uoCXmJ-iQ)
+***
 ## **Sommaire ― 📚**
 
 > ### 1: [Installation](https://github.com/Nishikoto/Insane_Admin2/wiki/_new#installation--%EF%B8%8F)
